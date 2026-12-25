@@ -1,0 +1,6 @@
+#pageflip {
+	width: 100%;
+	background: #ececec;
+}
+
+body, #pageflip, #pf-stage { background: url(../background.jpg) center/cover no-repeat fixed !important; }
